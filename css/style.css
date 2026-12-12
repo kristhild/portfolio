@@ -36,21 +36,23 @@ body.chapter{background:linear-gradient(var(--top),var(--bot) 1000px) var(--bot)
 .cfoot{text-align:center;padding:2.5rem 1rem;font-size:.9rem;color:rgba(247,232,203,.6)}
 
 /* about: open book, text laid out inside each page */
-.bookwrap{max-width:1245px;margin:1.5rem auto 0;padding:0 1rem}
-.openbook{position:relative;container-type:inline-size;aspect-ratio:765/438;width:100%;font-size:1cqw}
-.openbook>img{position:absolute;inset:0;width:100%;height:100%}
-.pg{position:absolute;top:8.6%;bottom:9%;width:33%;overflow:hidden;color:var(--body)}
-.pg.left{left:10%}.pg.right{left:58%}
+.bookwrap{max-width:min(1450px,100%);margin:1.5rem auto 0;padding:0 1rem;container-type:inline-size}
+.openbook{position:relative;width:100%;font-size:1.2cqw}
+.openbook>img{display:block;width:100%;height:auto}
+.pg{position:absolute;top:8.8%;bottom:9%;width:33%;overflow:hidden;color:var(--body)}
+.pg.left{left:10%}
+.pg.right{left:58%}
 .pg .run{font:500 .8em var(--fb);letter-spacing:.2em;color:var(--muted);margin:0 0 .6em}
 .pg h2{font:400 2.3em/1.1 var(--fd);color:var(--ink);margin:0 0 .4em}
 .pg p{font:400 .92em/1.4 var(--fb);margin:0 0 .45em}
 .pg .mg{font:italic 400 1.2em var(--fd);color:var(--rust);margin-top:.4em}
 .pg .fo{font:400 .85em var(--fd);color:var(--muted);position:absolute;bottom:0;margin:0}
-.pg.left .fo{left:0}.pg.right .fo{right:0}
-.ints div{margin:0 0 .5em}.ints dt{font:400 1.45em/1.2 var(--fd);color:var(--ink)}
+.pg.left .fo{left:0}
+.pg.right .fo{right:0}
+.ints div{margin:0 0 .5em}
+.ints dt{font:400 1.45em/1.2 var(--fd);color:var(--ink)}
 .ints dd{margin:0;font:400 .92em/1.4 var(--fb);color:var(--soft)}
 .flat{display:none}
-@media(max-width:820px){.openbook{display:none}.flat{display:block}}
 
 /* other chapter pages: paper sheet */
 .page{max-width:1000px;margin:0 auto 1rem;padding:0 1rem}

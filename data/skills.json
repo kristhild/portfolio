@@ -1,0 +1,9 @@
+{
+    "groups":[
+        {"name":"Languages","items":["Python","Java","JavaScript","HTML/CSS","SQL (SQLite, SQL Server)","R","DAX","MIPS/Assembly"]},
+        {"name":"Frameworks & libraries","items":["Node.js","Next.js","Vue.js","Flask","Gradio","Pandas","Playwright","BeautifulSoup","Openpyxl"]},
+        {"name":"Tools","items":["Power BI","Tableau","Git","GitHub","VS Code","IntelliJ","Cursor","Copilot","Hugging Face","RStudio","Jira","Microsoft Office"]},
+        {"name":"Coursework","items":["Web Development","Data Structures","Algorithms","Machine Learning","Multivariate Analysis", "Artificial Intelligence"]},
+        {"name":"Interpersonal","items":["Collaboration","Communication & Presentation","Agile","Leadership","Independence", "Problem-Solving", "Time-Management", "Creativity"]}
+    ]
+}

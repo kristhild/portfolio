@@ -1,0 +1,54 @@
+{
+    "projects":[
+        {
+            "id":"ust-game-gallery",
+            "title":"University Sustainability Game Gallery",
+            "summary":"As part of a capstone team project, I developed a public web platform for the university's Sustainability Office that allows students to discover, filter, and play sustainability-focused educational games through a centralized gallery. A major obstacle emerged when the original backend approaches using Qualtrics workflows and later Microsoft Forms encountered reliability issues and university security restrictions that prevented third-party applications from consistently accessing or updating files required by the website. To address this challenge, I contributed to testing, refining, and improving a new GitHub-native submission process that used GitHub Forms, YAML configuration files, GitHub Actions workflows, and JSON data updates to automate content submissions while remaining entirely within the GitHub ecosystem. As a result, my team delivered a fully automated, maintainable platform hosted on GitHub Pages that met project constraints, eliminated long-term permission concerns, and provided the Sustainability Office with a scalable solution for managing future game submissions.",
+            "category":"Web Development",
+            "tags":["automate", "workflow", "team", "sustainability"],
+            "year":2026,
+            "status":"Completed",
+            "featured":false,
+            "links":{"github":"","demo":"","writeup":""}},
+        {
+            "id":"ust-project-gallery",
+            "title":"University Project Gallery",
+            "summary":"I contributed to the development of a university-wide project gallery designed to address the lack of a centralized repository for student research, publications, prototypes, senior capstones, and other academic work. Working within the constraints of a lightweight, static architecture, my team built a platform using JavaScript, HTML, CSS, GitHub Pages, and GitHub Forms that enables students to submit projects through an automated GitHub-based workflow with built-in validation and publishing processes. The system provides powerful search and filtering capabilities while avoiding the complexity of traditional backend infrastructure through JSON-based data storage. As a sustainable and scalable solution, this platform makes it easier for students to find inspiration, connect with ongoing research, and demonstrates the breadth of innovation and achievement across the university to external partners and stakeholders.",
+            "category":"Web Development",
+            "tags":["Web Design", "Automate", "GitHub"],
+            "year":2026,
+            "status":"Completed",
+            "featured":false,
+            "links":{"github":"","demo":"","writeup":""}},
+        {
+            "id":"medicaid-approval-etl",
+            "title":"Automated Medicaid Data Tracking & Extraction",
+            "summary":"I transformed a previously manual and time-consuming process of tracking Medicaid state into an automated end-to-end pipeline. The primary challenge was transforming inconsistent and sequestered data into a reliable, maintainable system that could support ongoing updates while preserving data quality and structure. To address this, I designed a database and developed a Python pipeline that scrapes thousands of Medicaid application records, extracts information from complex multi-layered PDF documents, cleans and normalizes the data, loads it into a relational database schema, and synchronizes the results to an Excel reporting workbook for actuaries. As a result, I transformed a previously manual workflow into a one-command automated process, reducing processing time by 83% while creating a centralized source of truth that improved data accessibility, consistency, scalability, and reporting capabilities across the organization.",
+            "category":"Data Engineering",
+            "tags":["Web Design", "Automate","Python","Pandas","SQL"],
+            "year":2026,
+            "status":"Completed",
+            "featured":false,
+            "links":{"github":"","demo":"","writeup":""}},
+        {
+            "id":"coffee-data",
+            "title":"Coffee Quality Prediction",
+            "summary":"In my Data Mining and Machine Learning course, I worked on a project analyzing coffee quality data from the Coffee Quality Institute to better understand what factors contribute to a coffee's overall evaluation score. The dataset contained information about coffee characteristics such as bean type, country of origin, altitude, processing method, aroma, sweetness, acidity, flavor, balance, and other sensory evaluation metrics. Our objective was to identify meaningful patterns within the data and build predictive models capable of estimating the overall quality score assigned by coffee evaluators. I applied multiple machine learning and data mining techniques, including K-Nearest Neighbors (KNN), Neural Networks, Clustering, Linear Regression, and Regression Trees, to explore relationships between coffee attributes and overall quality ratings. The analysis demonstrated that predicting coffee quality is challenging because many evaluation criteria involve subjective human preferences. However, variables related to flavor, aftertaste, sweetness, and balance showed stronger relationships with overall quality scores. The project strengthened my ability to apply machine learning techniques like K-nearest neighbors and clustering to evaluate model performance and interpret complex datasets.",
+            "category":"Data Science",
+            "tags":["Data Mining", "Machine Learning", "Analysis", "Regression", "Neural Networks"],
+            "year":2024,
+            "status":"Completed",
+            "featured":false,
+            "links":{"github":"","demo":"","writeup":""}},
+        {
+            "id":"theo-study-abroad",
+            "title":"Medieval Mother Mary Paper",
+            "summary":"During a month-long study abroad program in Florence, Italy, I explored the influence of medieval Catholic theology on European history, politics, art, and culture through direct engagement with historical sites, local scholars, clergy, and cultural institutions. For my final research project, I examined the evolving representations of the Virgin Mary in medieval Christianity, analyzing how her image shifted between roles such as the holy virgin, grieving mother, and powerful Madonna to reflect changing theological and societal values. Studying these themes while living in the historical settings where they developed provided a unique perspective on the relationship between religion, art, and cultural identity. Beyond the academic research, the experience strengthened my adaptability, independence, cross-cultural communication skills, and ability to learn and thrive in an unfamiliar environment.",
+            "category":"Multidisciplinary",
+            "tags":["Multicultural", "Independence", "Problem-solving", "Theology", "Writing"],
+            "year":2025,
+            "status":"Completed",
+            "featured":false,
+            "links":{"github":"","demo":"","writeup":""}}
+    ]
+}

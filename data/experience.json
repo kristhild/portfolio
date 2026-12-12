@@ -6,24 +6,55 @@
             "place":"Minneapolis, MN",
             "dates":"Jan. 2026 – Aug. 2026",
             "points":
-                ["Automated internal scripts and queries through a Python task automation application, reducing manual labor and ensuring deliverables are distributed before posted deadlines.",
-                "Built an end-to-end data pipeline of Medicaid state payment approvals to a readable display for consultants.",
-                "Delivered sprint objectives in an Agile team setting, incorporating team and client feedback to iteratively enhance the product."]},
+                [
+                    "Automated internal scripts and queries through a Python task automation application, reducing manual labor and ensuring deliverables are distributed before posted deadlines.",
+                    "Built an end-to-end data pipeline of Medicaid state payment approvals to a readable display for consultants.",
+                    "Delivered sprint objectives in an Agile team setting, incorporating team and client feedback to iteratively enhance the product."
+                ]
+        },
         {
             "title":"Research Assistant",
             "org":"University of St. Thomas",
             "place":"St. Paul, MN",
             "dates":"Jul. 2025 – Jan. 2026",
             "points":
-                ["Programmed a full-stack web app with a live chatbot, integrating a fine-tuned LLM for real-time skill practice.",
-                "Engineered secure database and authentication workflows with Firebase and Python, enabling AI-user communication and session tracking."]},
+                [
+                    "Programmed a full-stack web app with a live chatbot, integrating a fine-tuned LLM for real-time skill practice.",
+                    "Engineered secure database and authentication workflows with Firebase and Python, enabling AI-user communication and session tracking."
+                ]
+        },
         {
             "title":"CS Teaching Assistant",
             "org":"University of St. Thomas",
             "place":"St. Paul, MN",
             "dates":"Sept. 2024 – May 2025",
             "points":
-                ["Developed an auto-grader using Java, Java parsing and the abstract syntax tree, reducing grading time by about 50%.",
-                "Graded coding labs and weekly technical quizzes, giving feedback to improve students' coding practices."]}
+                [
+                    "Developed an auto-grader using Java, Java parsing and the abstract syntax tree, reducing grading time by about 50%.",
+                    "Graded coding labs and weekly technical quizzes, giving feedback to improve students' coding practices."
+                ]
+        }
+    ],
+    "education":
+    [
+        {
+            "title":"B.S. in Computer Science, Data Science",
+            "org":"University of St. Thomas",
+            "place":"St. Paul, MN",
+            "dates":"Sept. 2023 – Dec. 2026",
+            "detail":"GPA 3.96 · Study abroad: Italy, Medieval and Renaissance Florence (Jan. 2025)",
+            "points":["Coursework: Web Development, Data Structures, Algorithms, Machine Learning, Multivariate Analysis"]
+        }
+    ],
+    "leadership":
+    [
+        {
+            "title":"President of Drawing Club",
+            "org":"University of St. Thomas",
+            "place":"St. Paul, MN",
+            "dates":"May 2025 – Jan. 2026",
+            "detail":"GPA 3.96 · Study abroad: Italy, Medieval and Renaissance Florence (Jan. 2025)",
+            "points":["Coursework: Web Development, Data Structures, Algorithms, Machine Learning, Multivariate Analysis"]
+        }
     ]
 }

@@ -29,10 +29,12 @@ if(page==='projects')(async()=>{
   const draw=()=>{el.innerHTML=`<div role="group" aria-label="Filter projects">${cats.map(c=>`<button class="chip" aria-pressed="${c===cur}" data-c="${esc(c)}">${esc(c)}</button>`).join('')}</div><div style="margin-top:1.5rem">${P.filter(p=>cur==='All'||p.category===cur).map(p=>`<article class="card"><h3>${esc(p.title)}</h3><div class="meta">${esc(p.category)} · ${esc(p.year)} · ${esc(p.status)}</div><p>${esc(p.summary)}</p><div>${(p.tags||[]).map(t=>`<span class="chip">${esc(t)}</span>`).join('')}</div><div class="links">${links(p.links)}</div></article>`).join('')||'<p class="note">No projects in this category yet.</p>'}</div>`;
     el.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{cur=b.dataset.c;draw();el.querySelector(`[data-c="${cur}"]`).focus()})};
   draw()})();
+
 if(page==='experience')(async()=>{
   const d=await load('experience.json');if(!d)return;
   const item=x=>`<div class="entry"><h3>${esc(x.title)}</h3><div class="meta">${esc(x.org)} · ${esc(x.place)} · ${esc(x.dates)}</div>${x.detail?`<p class="meta">${esc(x.detail)}</p>`:''}<ul>${(x.points||[]).map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div>`;
   $('#content').innerHTML=`<h2>Work &amp; research</h2>${d.experience.map(item).join('')}<h2>Education</h2>${d.education.map(item).join('')}`})();
+  
 if(page==='skills')(async()=>{
   const d=await load('skills.json');if(!d)return;
   $('#content').innerHTML=d.groups.map(g=>`<h2>${esc(g.name)}</h2><div>${g.items.map(i=>`<span class="chip">${esc(i)}</span>`).join('')}</div>`).join('')})();

@@ -49,6 +49,16 @@
             "year":2025,
             "status":"Completed",
             "featured":false,
+            "links":{"github":"","demo":"","writeup":""}},
+        {
+            "id":"draw-club-pres",
+            "title":"President of Drawing Club",
+            "summary":"As President of the University Drawing Club, I led the student executive board, coordinated events, managed club finances, oversaw marketing efforts, and worked to increase engagement among members. For several events, marketing tasks assigned to an officer, such as posting announcements on university platforms and social media, were repeatedly delayed until the day of the event or even shortly beforehand. This contributed to lower attendance than expected despite significant effort from the team to plan activities, create promotional materials, and organize logistics. When the problem continued, I realized that delegation alone does not guarantee execution. I learned to establish intermediate checkpoints throughout the week, communicate expectations more explicitly, assign concrete deadlines well before events, and create backup plans when critical tasks depended on a single individual. I also distributed marketing responsibilities across multiple officers to reduce risk and improve accountability. This experience taught me that effective leadership requires not only trusting team members, but also creating systems that support follow-through, accountability, and successful outcomes.",
+            "category":"Multidisciplinary",
+            "tags":["Leadership", "Delegation", "Coordination", "Initiative"],
+            "year":2025,
+            "status":"Completed",
+            "featured":false,
             "links":{"github":"","demo":"","writeup":""}}
     ]
 }

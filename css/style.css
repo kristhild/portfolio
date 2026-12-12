@@ -7,6 +7,7 @@ button{font:inherit}
 .menu-btn{background:none;border:0;padding:0;cursor:pointer;line-height:0}
 .bar{display:flex;align-items:center;gap:clamp(.8rem,4.6cqw,4.4rem)}
 .note{font:500 clamp(.8rem,1.3vw,1.2rem) var(--fb);letter-spacing:.025em;text-decoration:none;color:var(--cream)}
+
 /* home stage: everything placed in Figma coordinates, scaled with width */
 .wrap{--sw:min(100vw,calc(100svh*1440/950));display:flex;justify-content:center;background:linear-gradient(#43403C 0 calc(var(--sw)*284/1440),transparent 0),linear-gradient(#9A9D79,#262625 calc(var(--sw)*1004/1440)) var(--bot)}
 .fold{background:#43403C;text-align:center;padding:clamp(1.8rem,5vw,3.2rem) 1rem}.fold p{margin:0;font:400 clamp(.9rem,1.3vw,1.2rem) var(--fb);letter-spacing:.03em;color:rgba(247,232,203,.6)}
@@ -24,6 +25,7 @@ button{font:inherit}
 .book.lean:hover,.book.lean:focus-visible{transform:rotate(-11deg) translateY(-1.1cqw)}
 .wood{position:absolute;border-radius:.3cqw;background:linear-gradient(#6d4b33 0 7%,#3f2a1b 7% 40%,#2e1e13);box-shadow:0 .8cqw 1.4cqw rgba(0,0,0,.45)}
 .wood::after{content:"";position:absolute;inset:7% 0 0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 2px,transparent 2px 9px,rgba(0,0,0,.1) 9px 11px,transparent 11px 31px)}
+
 /* chapter pages */
 body.chapter{background:linear-gradient(var(--top),var(--bot) 1000px) var(--bot);min-height:100vh}
 .cbar{display:flex;justify-content:space-between;align-items:center;padding:1.1rem clamp(1rem,1.3vw,1.6rem)}
@@ -32,6 +34,7 @@ body.chapter{background:linear-gradient(var(--top),var(--bot) 1000px) var(--bot)
 .eyebrow{font:500 .7rem var(--fb);letter-spacing:.2em;color:var(--cream-d);margin:0 0 .4rem}
 .chead h1{font:400 clamp(2.8rem,6.6vw,4.4rem)/1.1 var(--fd);margin:0;color:var(--cream)}
 .cfoot{text-align:center;padding:2.5rem 1rem;font-size:.9rem;color:rgba(247,232,203,.6)}
+
 /* about: open book, text laid out inside each page */
 .bookwrap{max-width:1245px;margin:1.5rem auto 0;padding:0 1rem}
 .openbook{position:relative;container-type:inline-size;aspect-ratio:765/438;width:100%;font-size:1cqw}
@@ -48,6 +51,7 @@ body.chapter{background:linear-gradient(var(--top),var(--bot) 1000px) var(--bot)
 .ints dd{margin:0;font:400 .92em/1.4 var(--fb);color:var(--soft)}
 .flat{display:none}
 @media(max-width:820px){.openbook{display:none}.flat{display:block}}
+
 /* other chapter pages: paper sheet */
 .page{max-width:1000px;margin:0 auto 1rem;padding:0 1rem}
 .sheet{background:linear-gradient(90deg,rgba(0,0,0,.06),transparent 6%),var(--paper);color:var(--body);border-radius:4px;padding:clamp(1.5rem,5vw,3.2rem);box-shadow:0 14px 30px rgba(0,0,0,.4)}
@@ -59,6 +63,7 @@ button.chip{cursor:pointer}button.chip[aria-pressed=true]{background:var(--ink);
 .card{border-left:3px solid var(--num);padding:.1rem 0 .1rem 1rem;margin:0 0 1.8rem}.card .links a{margin-right:1rem;color:var(--rust)}
 .entry{border-left:2px solid var(--num);padding:0 0 .4rem 1.1rem;margin-bottom:1.4rem}.entry ul{padding-left:1.1rem;margin:.4rem 0}
 .embed{width:100%;height:80vh;border:1px solid rgba(97,67,49,.25);margin-top:1.5rem;background:#fff}
+
 /* menu drawer */
 dialog{border:0;padding:0;margin:0;height:100vh;max-height:none;width:min(460px,100vw);background:var(--drawer);color:var(--cream);overflow:auto}
 dialog::backdrop{background:rgba(23,30,23,.65)}
@@ -74,8 +79,8 @@ dialog[open]{animation:in .3s ease}@keyframes in{from{transform:translateX(-40px
 @media(prefers-reduced-motion:reduce){.book,.vine{transition:none}.book:hover,.book:focus-visible{transform:none}.book.lean:hover,.book.lean:focus-visible{transform:rotate(-11deg)}dialog[open]{animation:none}}
 
 /* spine titles sit in the oval of each book */
-.ttl{position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);writing-mode:vertical-rl;font:500 1.15cqw/1.2 var(--fd);letter-spacing:.06em;white-space:nowrap;text-align:center;color:var(--cream);text-shadow:0 1px 2px rgba(0,0,0,.4);pointer-events:none}
-.ttl.dk{color:#3b2616;text-shadow:0 1px 0 rgba(255,240,205,.25)}.ttl.two{font-size:1.02cqw}
+.ttl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);writing-mode:vertical-rl;font:500 1.75cqw/1.4 var(--fd);letter-spacing:.06em;white-space:nowrap;text-align:center;color:var(--cream);text-shadow:0 1px 2px rgba(0,0,0,.4);pointer-events:none}
+.ttl.dk{color:#3b2616;text-shadow:0 1px 0 rgba(255,240,205,.25)}.ttl.two{font-size:1.4cqw}
 
 /* ---- project media: archival photo plate in a book ---- */
 .card .plate{position:relative;margin:0 0 1.1rem;padding:.7rem .7rem .55rem;background:#f5ecd6;border:1px solid rgba(97,67,49,.3);box-shadow:0 6px 14px rgba(53,35,15,.25),inset 0 0 0 1px rgba(255,255,255,.45);max-width:100%}

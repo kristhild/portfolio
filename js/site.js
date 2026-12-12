@@ -1,5 +1,5 @@
 // ---- Edit these ----
-const CONTACT={email:'kristinahildebrandt3@gmail.com',github:'#',linkedin:'#',location:'St. Paul, MN'};
+const CONTACT={email:'kristinahildebrandt3@gmail.com',linkedin:'www.linkedin.com/in/kristina-hildebrandt-451124378',location:'St. Paul, MN'};
 const FIELDS='Software engineering / AI / Data / Consulting';
 // --------------------
 const CH=[['index.html','Home','00'],['about.html','About Me','01'],['projects.html','Projects','02'],['experience.html','Experience','03'],['skills.html','Skills','04'],['aspirations.html','Career Aspirations','05','Coming soon'],['resume.html','Resume','06']];

@@ -9,6 +9,11 @@
             "year":2026,
             "status":"Completed",
             "featured":false,
+            "media": {
+                "type": "image",
+                "src": "assets/gallery/game-header.png",
+                "url": "https://ericaganske.github.io/capstoneGameGallery/"
+            },
             "links":{"github":"","demo":"","writeup":""}},
         {
             "id":"ust-project-gallery",
@@ -19,6 +24,11 @@
             "year":2026,
             "status":"Completed",
             "featured":false,
+            "media": {
+                "type": "image",
+                "src": "assets/gallery/projects-header.png",
+                "url": "https://kristhild.github.io/capstoneStudentProjects/"
+            },
             "links":{"github":"","demo":"","writeup":""}},
         {
             "id":"medicaid-approval-etl",
@@ -29,6 +39,11 @@
             "year":2026,
             "status":"Completed",
             "featured":false,
+            "media": {
+                "type": "",
+                "src": "",
+                "url": ""
+            },
             "links":{"github":"","demo":"","writeup":""}},
         {
             "id":"coffee-data",
@@ -39,6 +54,37 @@
             "year":2024,
             "status":"Completed",
             "featured":false,
+            "media": {
+                "type": "slideshow",
+                "images": [
+                    "assets/coffee/DASC400-pres/slide1.png",
+                    "assets/coffee/DASC400-pres/slide2.png",
+                    "assets/coffee/DASC400-pres/slide3.png",
+                    "assets/coffee/DASC400-pres/slide4.png",
+                    "assets/coffee/DASC400-pres/slide5.png",
+                    "assets/coffee/DASC400-pres/slide6.png",
+                    "assets/coffee/DASC400-pres/slide7.png",
+                    "assets/coffee/DASC400-pres/slide8.png",
+                    "assets/coffee/DASC400-pres/slide9.png",
+                    "assets/coffee/DASC400-pres/slide10.png",
+                    "assets/coffee/DASC400-pres/slide11.png",
+                    "assets/coffee/DASC400-pres/slide12.png",
+                    "assets/coffee/DASC400-pres/slide13.png",
+                    "assets/coffee/DASC400-pres/slide14.png",
+                    "assets/coffee/DASC400-pres/slide15.png",
+                    "assets/coffee/DASC400-pres/slide16.png",
+                    "assets/coffee/DASC400-pres/slide17.png",
+                    "assets/coffee/DASC400-pres/slide18.png",
+                    "assets/coffee/DASC400-pres/slide19.png",
+                    "assets/coffee/DASC400-pres/slide20.png",
+                    "assets/coffee/DASC400-pres/slide21.png",
+                    "assets/coffee/DASC400-pres/slide22.png",
+                    "assets/coffee/DASC400-pres/slide23.png",
+                    "assets/coffee/DASC400-pres/slide24.png",
+                    "assets/coffee/DASC400-pres/slide25.png",
+                    "assets/coffee/DASC400-pres/slide26.png"
+                ]
+            },
             "links":{"github":"","demo":"","writeup":""}},
         {
             "id":"theo-study-abroad",
@@ -49,6 +95,11 @@
             "year":2025,
             "status":"Completed",
             "featured":false,
+            "media": {
+                "type": "image",
+                "src": "assets/italy-essay.png",
+                "url": ""
+            },
             "links":{"github":"","demo":"","writeup":"https://uofstthomasmn-my.sharepoint.com/:w:/g/personal/hild7441_stthomas_edu/cQogMMMLLEXFRYRwqCJF0hGVEgUD7sX4s21_pbeqir9Ft8kF3Q"}},
         {
             "id":"draw-club-pres",
@@ -59,6 +110,16 @@
             "year":2025,
             "status":"Completed",
             "featured":false,
+            "media": {
+                "type": "slideshow",
+                "images": [
+                    "assets/drawing-club/poster-day.JPEG",
+                    "assets/drawing-club/poster.png",
+                    "assets/drawing-club/meeting-ust-background.jpg",
+                    "assets/drawing-club/drawing.jpg",
+                    "assets/drawing-club/anime-collab.jpg"
+                ]
+            },
             "links":{"github":"","demo":"","writeup":""}}
     ]
 }

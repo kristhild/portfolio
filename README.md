@@ -1,4 +1,4 @@
-# Kristina Hildebrandt: a personal library of work & ideas
+# Kristina Hildebrandt: A Personal Signature Work Reflection
 
 **My Biggest Takeaway**
 When I began studying computer science and data science at the University of St. Thomas, I was primarily focused on developing technical expertise and theoretical knowledge for my future career. I believed my success as a programmer would be determined by my ability to write efficient code, design scalable databases, analyze data accurately, and master programming languages. However, throughout my academic and professional experiences, I repeatedly encountered a different reality: even the most technically sophisticated solution is ineffective if the people who rely on it cannot understand, trust, or use it. Time and again, I found myself translating technical concepts for non-technical stakeholders, documenting complex systems for teammates, presenting project decisions, and helping groups develop a shared understanding of a problem. I discovered that success in my aspirations depended not only on what I built, but also on how effectively I communicated my work and reasoning.
